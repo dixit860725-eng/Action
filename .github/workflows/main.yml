@@ -1,13 +1,15 @@
+
 name: Arpit
 
 on:
- push:
-    branches : [main]
+  push:
+    branches: [main]
 
 jobs:
-    demo:
-      runs-on: ubuntu-latest
+  demo:
+    runs-on: ubuntu-latest
 
-steps:
- - name : Greeting
-    run : echo "Hello "
+    steps:
+      - name: Greeting
+        run: echo "Hello Arpit"
+
